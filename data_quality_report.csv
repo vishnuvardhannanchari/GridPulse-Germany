@@ -1,0 +1,8 @@
+metric,value
+Original Rows,2016
+Cleaned Rows,251
+Removed Rows,1765
+Missing Timestamps,0
+Missing Values,1765
+Duplicate Rows,0
+Negative Measurements,0
