@@ -91,6 +91,6 @@ Vishnu Vardhan Nanchari
 
 MSc Data Science | Data Analytics | Business Intelligence
 
-GitHub: [vishnuvardhannanchari](https://github.com/vishnuvardhannanchari)
+GitHub: vishnuvardhannanchari(https://github.com/vishnuvardhannanchari)
 
 If you find this project interesting, feel free to explore the repository.
